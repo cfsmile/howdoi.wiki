@@ -1,4 +1,4 @@
-# 翻译[about-github-wikis/](https://help.github.com/articles/about-github-wikis/)中英对照
+# [about-github-wikis](https://help.github.com/articles/about-github-wikis/)翻译中英对照
 
 ## About GitHub Wikis
 ## 集囗[^trans-name]（GitHub）维基简介
